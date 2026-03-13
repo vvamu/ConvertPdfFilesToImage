@@ -1,0 +1,144 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\nadezhda\\BSTU_work_files_bstu\\projects\\iu\\ConvertPdfFilesToImage\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{075F3F37-F705-AD75-7C0E-79E40E847907}|ConvertPdfFilesToImage.csproj|d:\\nadezhda\\bstu_work_files_bstu\\projects\\iu\\convertpdffilestoimage\\data.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{075F3F37-F705-AD75-7C0E-79E40E847907}|ConvertPdfFilesToImage.csproj|solutionrelative:data.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{075F3F37-F705-AD75-7C0E-79E40E847907}|ConvertPdfFilesToImage.csproj|d:\\nadezhda\\bstu_work_files_bstu\\projects\\iu\\convertpdffilestoimage\\workers\\renamer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{075F3F37-F705-AD75-7C0E-79E40E847907}|ConvertPdfFilesToImage.csproj|solutionrelative:workers\\renamer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{075F3F37-F705-AD75-7C0E-79E40E847907}|ConvertPdfFilesToImage.csproj|d:\\nadezhda\\bstu_work_files_bstu\\projects\\iu\\convertpdffilestoimage\\models\\olimpuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{075F3F37-F705-AD75-7C0E-79E40E847907}|ConvertPdfFilesToImage.csproj|solutionrelative:models\\olimpuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{075F3F37-F705-AD75-7C0E-79E40E847907}|ConvertPdfFilesToImage.csproj|d:\\nadezhda\\bstu_work_files_bstu\\projects\\iu\\convertpdffilestoimage\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{075F3F37-F705-AD75-7C0E-79E40E847907}|ConvertPdfFilesToImage.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{075F3F37-F705-AD75-7C0E-79E40E847907}|ConvertPdfFilesToImage.csproj|d:\\nadezhda\\bstu_work_files_bstu\\projects\\iu\\convertpdffilestoimage\\workers\\imageeditor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{075F3F37-F705-AD75-7C0E-79E40E847907}|ConvertPdfFilesToImage.csproj|solutionrelative:workers\\imageeditor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{075F3F37-F705-AD75-7C0E-79E40E847907}|ConvertPdfFilesToImage.csproj|d:\\nadezhda\\bstu_work_files_bstu\\projects\\iu\\convertpdffilestoimage\\workers\\pdftojpegconverter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{075F3F37-F705-AD75-7C0E-79E40E847907}|ConvertPdfFilesToImage.csproj|solutionrelative:workers\\pdftojpegconverter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 453,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:131:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:132:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:129:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "OlimpUser.cs",
+              "DocumentMoniker": "D:\\nadezhda\\BSTU_work_files_bstu\\projects\\iu\\ConvertPdfFilesToImage\\Models\\OlimpUser.cs",
+              "RelativeDocumentMoniker": "Models\\OlimpUser.cs",
+              "ToolTip": "D:\\nadezhda\\BSTU_work_files_bstu\\projects\\iu\\ConvertPdfFilesToImage\\Models\\OlimpUser.cs",
+              "RelativeToolTip": "Models\\OlimpUser.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-12T12:31:31.085Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "data.json",
+              "DocumentMoniker": "D:\\nadezhda\\BSTU_work_files_bstu\\projects\\iu\\ConvertPdfFilesToImage\\data.json",
+              "RelativeDocumentMoniker": "data.json",
+              "ToolTip": "D:\\nadezhda\\BSTU_work_files_bstu\\projects\\iu\\ConvertPdfFilesToImage\\data.json",
+              "RelativeToolTip": "data.json",
+              "ViewState": "AgIAAF8SAAAAAAAAAAAwwHgSAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-03-12T12:21:47.952Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Renamer.cs",
+              "DocumentMoniker": "D:\\nadezhda\\BSTU_work_files_bstu\\projects\\iu\\ConvertPdfFilesToImage\\Workers\\Renamer.cs",
+              "RelativeDocumentMoniker": "Workers\\Renamer.cs",
+              "ToolTip": "D:\\nadezhda\\BSTU_work_files_bstu\\projects\\iu\\ConvertPdfFilesToImage\\Workers\\Renamer.cs",
+              "RelativeToolTip": "Workers\\Renamer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-12T12:15:29.369Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "PdfToJpegConverter.cs",
+              "DocumentMoniker": "D:\\nadezhda\\BSTU_work_files_bstu\\projects\\iu\\ConvertPdfFilesToImage\\Workers\\PdfToJpegConverter.cs",
+              "RelativeDocumentMoniker": "Workers\\PdfToJpegConverter.cs",
+              "ToolTip": "D:\\nadezhda\\BSTU_work_files_bstu\\projects\\iu\\ConvertPdfFilesToImage\\Workers\\PdfToJpegConverter.cs",
+              "RelativeToolTip": "Workers\\PdfToJpegConverter.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAgwCIAAABBAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-10T13:23:05.298Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "ImageEditor.cs",
+              "DocumentMoniker": "D:\\nadezhda\\BSTU_work_files_bstu\\projects\\iu\\ConvertPdfFilesToImage\\Workers\\ImageEditor.cs",
+              "RelativeDocumentMoniker": "Workers\\ImageEditor.cs",
+              "ToolTip": "D:\\nadezhda\\BSTU_work_files_bstu\\projects\\iu\\ConvertPdfFilesToImage\\Workers\\ImageEditor.cs",
+              "RelativeToolTip": "Workers\\ImageEditor.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAgwCUAAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-10T13:22:17.332Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\nadezhda\\BSTU_work_files_bstu\\projects\\iu\\ConvertPdfFilesToImage\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "D:\\nadezhda\\BSTU_work_files_bstu\\projects\\iu\\ConvertPdfFilesToImage\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-10T11:53:30.762Z"
+            }
+          ]
+        },
+        {
+          "DockedWidth": 16,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:129:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
