@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("ConvertPdfFilesToImage")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+13f18148e89ce2ece196d9f95d88c9b4d4f842c2")]
 [assembly: System.Reflection.AssemblyProductAttribute("ConvertPdfFilesToImage")]
 [assembly: System.Reflection.AssemblyTitleAttribute("ConvertPdfFilesToImage")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

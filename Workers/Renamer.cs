@@ -1,4 +1,5 @@
 ﻿
+using ConvertPdfFilesToImage.Logging;
 using ConvertPdfFilesToImage.Models;
 using System.Text.Json;
 
@@ -14,23 +15,26 @@ internal static class Renamer
 		var items = Directory.GetFiles(filesToRenamePath);
 		if (items.Count() == 0) return;
 
-		if (!Directory.Exists(outputFolder)) 
+		if (!Directory.Exists(outputFolder))
+		{
+			Logger.Log($"Folder {outputFolder} created");
 			Directory.CreateDirectory(outputFolder);
-
+		}
+			
 		foreach (var item in items)
 		{
 			var resultFileName = GetNameByFile(item);
 			if (string.IsNullOrEmpty(resultFileName))
 			{
-				Console.WriteLine($"Not found {item}");
+				Logger.Log($"Not found {item}");
 				continue;
 			}
 			var newFilePath = Path.Combine(outputFolder, resultFileName + Path.GetExtension(item));
-
 			File.Copy(item, newFilePath);
+			Logger.Log($"File {item} copied to {newFilePath}");
 		}
 
-		Console.WriteLine("Обрезка завершена!");
+		Logger.Log($"Files '{filesToRenamePath}' renamed to '{outputFolder}' by file {datafilePath}");
 	}
 
 	internal static string? GetNameByFile(string filenameToRename)

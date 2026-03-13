@@ -1,10 +1,17 @@
 ﻿using Aspose.Pdf;
 using Aspose.Pdf.Devices;
+using ConvertPdfFilesToImage.Logging;
 
 internal static class PdfToJpegConverter
 {
 	internal static void ConvertFilesByPdfToImages(string pdfFolder, string outputFolder)
 	{
+		int dpi = 200; // Разрешением 150 DPI
+		int percentCompression = 90; // 90 - качество
+
+		Resolution resolution = new Resolution(dpi); 
+		JpegDevice jpegDevice = new JpegDevice(resolution, percentCompression); 
+
 		string[] pdfFiles = Directory.GetFiles(pdfFolder, "*.pdf");
 		if (pdfFiles.Count() == 0) return;
 
@@ -17,19 +24,18 @@ internal static class PdfToJpegConverter
 			File.Delete(filePath);
 		}
 
+		if (fileJpg.Length > 0)
+			Logger.Log($"{fileJpg.Length} files by folder {outputFolder} removed");
+
 		foreach (string pdfPath in pdfFiles)
 		{
 			using (Document pdfDocument = new Document(pdfPath))
 			{
-				Resolution resolution = new Resolution(200); // Разрешением 150 DPI
-				JpegDevice jpegDevice = new JpegDevice(resolution, 90); // 90 - качество
-
-				
 				for (int pageCount = 1; pageCount <= pdfDocument.Pages.Count; pageCount++)
 				{
 					if (pageCount > 1)
 					{
-						Console.WriteLine($"Pages count > 1 in file {Path.GetFileNameWithoutExtension(pdfPath)}");
+						Logger.Log($"Pages count > 1 in file {Path.GetFileNameWithoutExtension(pdfPath)}");
 						continue;
 					}
 					string fileName = Path.GetFileNameWithoutExtension(pdfPath);
@@ -39,10 +45,10 @@ internal static class PdfToJpegConverter
 					{
 						jpegDevice.Process(pdfDocument.Pages[pageCount], imageStream);
 					}
+					Logger.Log($"File {pdfFolder} coverted to {outputFolder}");
 				}
 			}
 		}
-
-		Console.WriteLine("Конвертация завершена!");
+		Logger.Log($"Pdf files by folder {pdfFolder} converted to .jpg {outputFolder} with DPI - {dpi} Compression - {percentCompression}");
 	}
 }
